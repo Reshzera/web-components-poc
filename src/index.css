@@ -1,0 +1,93 @@
+:root {
+  color: #111827;
+  background: #f9fafb;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+code,
+pre {
+  font-family: Consolas, monospace;
+}
+
+code,
+pre {
+  font-size: 0.95em;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.content {
+  width: min(100%, 40rem);
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+h1 {
+  margin: 0.5rem 0 0;
+  font-size: 2rem;
+}
+
+.description {
+  margin: 1rem 0 0;
+  color: #4b5563;
+}
+
+.card-wrapper {
+  margin-top: 1.5rem;
+}
+
+.message {
+  margin: 1rem 0 0;
+  color: #111827;
+}
+
+.code-block {
+  margin: 1rem 0 0;
+  padding: 1rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  background: #f3f4f6;
+  border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 1rem;
+  }
+}
